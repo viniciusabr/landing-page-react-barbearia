@@ -1,0 +1,100 @@
+/* reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100svh;
+
+  background: url('./../../assets/hero.jpg') center / cover no-repeat;
+
+  display: flex;
+  align-items: center;
+
+  padding: 48px 24px;
+}
+
+/* overlay escuro pra legibilidade */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* conteúdo do hero */
+.content {
+  position: relative;
+  max-width: 720px;
+  color: #fff;
+
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* headline */
+.content h1 {
+  font-size: clamp(2.2rem, 6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+
+  margin-bottom: 16px;
+}
+
+/* subheadline */
+.content p {
+  font-size: 1rem;
+  opacity: 0.9;
+  max-width: 520px;
+
+  margin-bottom: 24px;
+}
+
+/* botão CTA */
+.cta {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 14px 32px;
+  min-height: 48px;
+
+  background: #38bdf8;
+  color: #0f172a;
+
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+
+  transition: transform 0.2s ease, background 0.2s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.cta:hover {
+  background: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* microcopy opcional */
+.microcopy {
+  display: block;
+  margin-top: 12px;
+
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+/* DESKTOP */
+@media (min-width: 768px) {
+  .hero {
+    padding: 0 64px;
+  }
+
+  .content h1 {
+    font-size: clamp(3rem, 4vw, 4rem);
+  }
+
+  .content p {
+    font-size: 1.125rem;
+  }
+}
